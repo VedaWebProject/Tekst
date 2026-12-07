@@ -2,8 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended",
-    "schedule:monthly",
-    "schedule:automergeDaily"
+    "schedule:monthly"
   ],
   "baseBranchPatterns": ["main"],
   "prHourlyLimit": 20,
