@@ -81,7 +81,7 @@ services:
       - dev
 
   mailpit:
-    image: axllent/mailpit:v1.31
+    image: axllent/mailpit:v1.34
     restart: unless-stopped
     init: true
     volumes:
