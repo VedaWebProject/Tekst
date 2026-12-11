@@ -27,7 +27,7 @@ jobs:
       - name: Use Node.js 20.14.0
         uses: actions/setup-node@v7
         with:
-          node-version: "24.23.0"
+          node-version: "26.15.0"
           cache: "npm"
           cache-dependency-path: "./Tekst-Web/package-lock.json"
       - run: npm install
