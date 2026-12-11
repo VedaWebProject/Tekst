@@ -33,7 +33,7 @@ jobs:
       - run: sudo mkdir includes && sudo cp ../Tekst-Web/i18n/help/enUS/** includes/
       - run: pip install zensical==0.0.62
       - run: zensical build --clean --strict
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: "docs/site"
       - name: Deploy to GitHub Pages
