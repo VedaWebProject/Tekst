@@ -64,7 +64,7 @@
     "markdown-toc": "^1.2.0",
     "marked": "^18.4.1",
     "naive-ui": "^2.45.3",
-    "npm-run-all2": "^8.0.0",
+    "npm-run-all2": "^9.0.0",
     "openapi-typescript": "^7.4.1",
     "prettier": "^3.3.3",
     "start-server-and-test": "^3.0.0",
