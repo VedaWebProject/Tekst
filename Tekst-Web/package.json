@@ -26,7 +26,7 @@
     "@tiptap/pm": "^3.0.0",
     "@tiptap/starter-kit": "^3.0.0",
     "@tiptap/vue-3": "^3.0.0",
-    "@vueuse/core": "^14.0.0",
+    "@vueuse/core": "^15.1.0",
     "codemirror": "^6.0.1",
     "color2k": "^2.0.3",
     "driver.js": "^1.4.0",
@@ -36,7 +36,7 @@
     "normalize.css": "^8.0.1",
     "notyourface": "^1.0.4",
     "openapi-fetch": "^0.17.0",
-    "pinia": "^3.0.0",
+    "pinia": "^4.1.0",
     "thememirror": "^2.0.1",
     "vue": "^3.5.6",
     "vue-codemirror": "^6.1.1",
@@ -44,7 +44,7 @@
     "vue-router": "^5.0.0"
   },
   "devDependencies": {
-    "@babel/types": "^7.25.6",
+    "@babel/types": "^8.1.6",
     "@intlify/eslint-plugin-vue-i18n": "^4.0.0",
     "@intlify/unplugin-vue-i18n": "^11.0.0",
     "@lucide/vue": "^1.7.0",
@@ -52,7 +52,7 @@
     "@tsconfig/node24": "^24.0.0",
     "@types/color": "^4.0.0",
     "@types/js-cookie": "^3.0.6",
-    "@types/jsdom": "^28.0.0",
+    "@types/jsdom": "^30.0.0",
     "@types/node": "^24.0.0",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/eslint-config-prettier": "^10.0.0",
@@ -60,9 +60,9 @@
     "@vue/tsconfig": "^0.9.0",
     "eslint": "^10.0.0",
     "eslint-plugin-vue": "^10.0.0",
-    "jsdom": "^29.0.0",
+    "jsdom": "^31.2.0",
     "markdown-toc": "^1.2.0",
-    "marked": "^17.0.0",
+    "marked": "^18.4.1",
     "naive-ui": "^2.45.3",
     "npm-run-all2": "^8.0.0",
     "openapi-typescript": "^7.4.1",
@@ -74,6 +74,6 @@
     "yaml": "^2.7.0"
   },
   "allowScripts": {
-    "esbuild@0.25.12": true
+    "esbuild@0.28.2": true
   }
 }
