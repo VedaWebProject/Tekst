@@ -4,7 +4,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](https://vite.dev/)
 
-This project holds the codebase for the **client** part of the Tekst platform.
+This project holds the codebase for the **web client** of the Tekst platform.
 For general information on Tekst, visit the [Tekst repository](https://github.com/VedaWebProject/tekst).
 
 ## Development
